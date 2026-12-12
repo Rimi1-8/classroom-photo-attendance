@@ -1,0 +1,15 @@
+{
+  "deep_similarity_threshold": 0.75,
+  "deep_ambiguity_margin": 0.08,
+  "minimum_face_size": 40,
+  "minimum_blur_score": 45.0,
+  "minimum_brightness": 35,
+  "maximum_brightness": 225,
+  "embedding_batch_size": 16,
+  "max_image_side": 3200,
+  "max_image_pixels": 24000000,
+  "max_upload_mb": 20,
+  "max_queue_size": 64,
+  "max_pending_per_teacher": 3,
+  "login_lifetime_hours": 8
+}

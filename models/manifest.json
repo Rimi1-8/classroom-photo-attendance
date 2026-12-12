@@ -1,0 +1,25 @@
+{
+  "model_id": "vggface2-inception-resnet-v1-512",
+  "files": {
+    "facenet-vggface2.pt": {
+      "sha256": "281cebca8662831adb987a874bdcb36e73f5b1c6dc5ee5878f305e985625d99b",
+      "bytes": 111898327,
+      "source": "https://github.com/timesler/facenet-pytorch/releases/download/v2.2.9/20180402-114759-vggface2.pt"
+    },
+    "pnet.pt": {
+      "sha256": "a2a71925e0b9996a42f63e47efc1ca19043e69558b5c523b978d611dfae49c8f",
+      "bytes": 28570,
+      "source": "facenet_pytorch-2.6.0-py3-none-any.whl/facenet_pytorch/data/pnet.pt"
+    },
+    "rnet.pt": {
+      "sha256": "bbb937de72efc9ef83b186c49f5f558467a1d7e3453a8ece0d71a886633f6a86",
+      "bytes": 403147,
+      "source": "facenet_pytorch-2.6.0-py3-none-any.whl/facenet_pytorch/data/rnet.pt"
+    },
+    "onet.pt": {
+      "sha256": "165bfbe42940416ccfb977545cf0e976d5bf321f67083ae2aaaa5c764280118d",
+      "bytes": 1559269,
+      "source": "facenet_pytorch-2.6.0-py3-none-any.whl/facenet_pytorch/data/onet.pt"
+    }
+  }
+}
